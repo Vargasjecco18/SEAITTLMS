@@ -200,7 +200,8 @@ html[data-theme="default"] {
     --shadow-lg: 0 14px 34px rgba(10, 33, 77, 0.18);
     --chrome-header-bg: linear-gradient(90deg, #07265a, #0b3d86);
     --chrome-side-bg: linear-gradient(180deg, #0a2b61, #07214b);
-    --chrome-text:#0d1b38;
+    --brand-gradient: linear-gradient(135deg, #0a3f8f, #1769d1);
+    --chrome-text:#1769d1;
     --chrome-muted: #b9c9e8;
     --chrome-border: #1b4283;
     --chrome-hover: rgba(255, 255, 255, 0.1);
